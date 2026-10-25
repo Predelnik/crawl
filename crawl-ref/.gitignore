@@ -252,6 +252,10 @@ source/.tx/config
 /source/util/monster/vault_monster_data.h
 /source/util/monster/*.d
 
+# generated files for wiki
+/source/util/wiki/wiki
+/source/util/wiki/*.d
+
 # executable files for catch2_tests
 /source/catch2-tests-executable
 /source/catch2-tests-executable.exe
